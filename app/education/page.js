@@ -33,6 +33,8 @@ export default function EducationPage() {
               id={h.id}
               title={h.title}
               subtitle={h.subtitle}
+              subtitleHref={h.link}
+              period={h.period}
               description={h.description}
               images={h.images}
               mediaVariant="wide"
